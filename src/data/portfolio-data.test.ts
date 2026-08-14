@@ -24,8 +24,20 @@ describe("portfolio data", () => {
     expect(isConfiguredLink("https://github.com/carlos")).toBe(true);
   });
 
+  it("exposes the supplied professional contact links", () => {
+    expect(profile.contact.whatsapp.href).toBe("https://wa.me/5517991391284");
+    expect(profile.contact.github.href).toBe(
+      "https://github.com/Carlos-Candido/portfolio-carlos",
+    );
+    expect(profile.contact.linkedin.href).toBe(
+      "https://www.linkedin.com/in/carlos-alberto-candido",
+    );
+  });
+
   it("only resolves assets inside public", () => {
     expect(publicAssetExists("/profile/.gitkeep")).toBe(true);
+    expect(publicAssetExists(profile.photo.src)).toBe(true);
+    expect(publicAssetExists(profile.resume.src)).toBe(true);
     expect(publicAssetExists("/../../package.json")).toBe(false);
   });
 });

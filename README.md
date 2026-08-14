@@ -26,12 +26,13 @@ npm run build
 
 Os valores `TODO_REPLACE_*` são intencionais. Enquanto não forem substituídos, os respectivos links aparecem desabilitados e não levam o visitante a endereços inventados.
 
-## Assets pendentes
+## Assets pessoais
 
-- Foto profissional: `public/profile/carlos-candido.webp`
-- Currículo: `public/curriculo-carlos-candido.pdf`
+- Foto profissional: `public/profile/carlos-candido.jpg`
+- Currículo: `public/documents/curriculo-carlos-candido.pdf`
 
-O retrato possui fallback neutro. O botão de currículo só é habilitado quando o PDF existe no caminho esperado.
+O retrato possui fallback neutro. O botão de currículo só é habilitado quando o
+PDF existe no caminho esperado.
 
 ## GitHub Pages
 

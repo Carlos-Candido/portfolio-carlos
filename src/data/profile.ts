@@ -21,17 +21,23 @@ export const profile = {
     "Gosto de entender o problema antes da tecnologia. Meu trabalho combina backend, interfaces web e banco de dados para transformar processos manuais em sistemas úteis, organizados e preparados para evoluir.",
   ],
   photo: {
-    src: "/profile/carlos-candido.webp",
+    src: "/profile/carlos-candido.jpg",
     alt: "Retrato profissional de Carlos Cândido",
   },
   resume: {
-    src: "/curriculo-carlos-candido.pdf",
+    src: "/documents/curriculo-carlos-candido.pdf",
     label: "Baixar currículo",
   },
   contact: {
-    email: { label: "E-mail", href: "TODO_REPLACE_EMAIL" },
-    github: { label: "GitHub", href: "https://github.com/Carlos-Candido" },
-    linkedin: { label: "LinkedIn", href: "TODO_REPLACE_LINKEDIN" },
+    whatsapp: { label: "WhatsApp", href: "https://wa.me/5517991391284" },
+    github: {
+      label: "GitHub",
+      href: "https://github.com/Carlos-Candido/portfolio-carlos",
+    },
+    linkedin: {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/carlos-alberto-candido",
+    },
   } satisfies Record<string, ConfigurableLink>,
   facts: [
     { label: "Formação", value: "ADS · FATEC Jales" },
@@ -81,7 +87,14 @@ export const profile = {
     {
       category: "Backend",
       description: "APIs, autenticação e regras de negócio.",
-      items: ["C#", ".NET", "ASP.NET Core", "Entity Framework Core", "REST APIs", "JWT"],
+      items: [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "Entity Framework Core",
+        "REST APIs",
+        "JWT",
+      ],
     },
     {
       category: "Frontend",

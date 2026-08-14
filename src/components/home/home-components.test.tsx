@@ -20,7 +20,7 @@ describe("home components", () => {
   });
 
   it("renders every required home section and the real projects", () => {
-    render(<PortfolioPage photoAvailable={false} resumeAvailable={false} />);
+    render(<PortfolioPage photoAvailable resumeAvailable />);
     expect(
       screen.getByRole("heading", {
         name: /projetos que começam no problema/i,
@@ -34,6 +34,16 @@ describe("home components", () => {
     expect(
       screen.getByRole("heading", {
         name: /vamos transformar uma ideia em software/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", {
+        name: /falar com Carlos Cândido pelo WhatsApp/i,
+      }),
+    ).toHaveAttribute("href", "https://wa.me/5517991391284");
+    expect(
+      screen.getByRole("img", {
+        name: /retrato profissional de Carlos Cândido/i,
       }),
     ).toBeInTheDocument();
   });
