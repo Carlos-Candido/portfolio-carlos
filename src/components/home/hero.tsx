@@ -1,4 +1,11 @@
-import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowUpRight,
+  Github,
+  Linkedin,
+  MapPin,
+  MessageCircle,
+} from "lucide-react";
 import Image from "next/image";
 
 import { ConfiguredLink } from "@/components/ui/configured-link";
@@ -10,7 +17,10 @@ type HeroProps = Readonly<{
 }>;
 
 const DeveloperSnippet = () => (
-  <div aria-label="Resumo técnico de Carlos Cândido" className="developer-snippet">
+  <div
+    aria-label="Resumo técnico de Carlos Cândido"
+    className="developer-snippet"
+  >
     <div className="snippet-bar" aria-hidden="true">
       <span />
       <span />
@@ -20,8 +30,10 @@ const DeveloperSnippet = () => (
     <pre>
       <code>
         <span className="code-keyword">const</span> developer = {"{"}
-        {"\n  "}name: <span className="code-value">&quot;{profile.name}&quot;</span>,
-        {"\n  "}role: <span className="code-value">&quot;Full Stack Developer&quot;</span>,
+        {"\n  "}name:{" "}
+        <span className="code-value">&quot;{profile.name}&quot;</span>,{"\n  "}
+        role:{" "}
+        <span className="code-value">&quot;Full Stack Developer&quot;</span>,
         {"\n  "}focus: [
         {profile.focusAreas.map((area, index) => (
           <span key={area}>
@@ -29,8 +41,8 @@ const DeveloperSnippet = () => (
             {index < profile.focusAreas.length - 1 ? ", " : ""}
           </span>
         ))}
-        ]
-        {"\n"}{"}"};<span aria-hidden="true" className="code-cursor" />
+        ]{"\n"}
+        {"}"};<span aria-hidden="true" className="code-cursor" />
       </code>
     </pre>
   </div>
@@ -65,11 +77,27 @@ export const Hero = ({ photoAvailable }: HeroProps) => (
           {profile.location}
         </p>
         <div aria-label="Redes e contatos" className="social-links">
-          {Object.values(profile.contact).map((link) => (
-            <ConfiguredLink className="text-link" href={link.href} key={link.label}>
-              {link.label}
-            </ConfiguredLink>
-          ))}
+          <ConfiguredLink
+            className="text-link"
+            href={profile.contact.whatsapp.href}
+          >
+            <MessageCircle aria-hidden="true" size={16} />
+            {profile.contact.whatsapp.label}
+          </ConfiguredLink>
+          <ConfiguredLink
+            className="text-link"
+            href={profile.contact.github.href}
+          >
+            <Github aria-hidden="true" size={16} />
+            {profile.contact.github.label}
+          </ConfiguredLink>
+          <ConfiguredLink
+            className="text-link"
+            href={profile.contact.linkedin.href}
+          >
+            <Linkedin aria-hidden="true" size={16} />
+            {profile.contact.linkedin.label}
+          </ConfiguredLink>
         </div>
       </div>
     </div>
@@ -88,7 +116,10 @@ export const Hero = ({ photoAvailable }: HeroProps) => (
             src={withBasePath(profile.photo.src)}
           />
         ) : (
-          <div aria-label="Espaço reservado para o retrato de Carlos Cândido" className="portrait-fallback">
+          <div
+            aria-label="Espaço reservado para o retrato de Carlos Cândido"
+            className="portrait-fallback"
+          >
             <span>{profile.initials}</span>
             <p>Retrato em breve</p>
           </div>

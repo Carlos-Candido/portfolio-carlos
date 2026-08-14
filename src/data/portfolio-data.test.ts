@@ -27,7 +27,7 @@ describe("portfolio data", () => {
   it("exposes the supplied professional contact links", () => {
     expect(profile.contact.whatsapp.href).toBe("https://wa.me/5517991391284");
     expect(profile.contact.github.href).toBe(
-      "https://github.com/Carlos-Candido/portfolio-carlos",
+      "https://github.com/Carlos-Candido",
     );
     expect(profile.contact.linkedin.href).toBe(
       "https://www.linkedin.com/in/carlos-alberto-candido",

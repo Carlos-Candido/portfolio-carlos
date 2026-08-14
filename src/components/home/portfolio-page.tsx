@@ -34,7 +34,7 @@ type PortfolioPageProps = Readonly<{
 const technologyIcons = [Code2, Braces, Database, CloudCog] as const;
 
 const AboutSection = () => (
-  <section className="content-section section-shell" id="sobre">
+  <section className="about-section content-section section-shell" id="sobre">
     <Reveal className="about-layout">
       <div className="about-heading">
         <p className="eyebrow">01 · Sobre</p>

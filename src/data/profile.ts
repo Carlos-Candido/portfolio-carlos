@@ -32,7 +32,7 @@ export const profile = {
     whatsapp: { label: "WhatsApp", href: "https://wa.me/5517991391284" },
     github: {
       label: "GitHub",
-      href: "https://github.com/Carlos-Candido/portfolio-carlos",
+      href: "https://github.com/Carlos-Candido",
     },
     linkedin: {
       label: "LinkedIn",

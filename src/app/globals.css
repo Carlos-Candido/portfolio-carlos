@@ -60,7 +60,11 @@
   }
 
   body::before {
-    background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px);
+    background-image: linear-gradient(
+      to right,
+      var(--grid-line) 1px,
+      transparent 1px
+    );
     background-size: min(8vw, 7.5rem) 100%;
     content: "";
     inset: 0;
@@ -296,7 +300,7 @@
 
   /* Hero */
   .hero {
-    @apply grid min-h-[100svh] items-center gap-14 pb-20 pt-32 lg:grid-cols-[1.04fr_0.96fr] lg:gap-8 lg:pb-24 lg:pt-28;
+    @apply grid min-h-[100svh] items-center gap-14 pb-6 pt-32 lg:grid-cols-[1.04fr_0.96fr] lg:gap-8 lg:pb-6 lg:pt-28;
   }
 
   .hero-copy {
@@ -345,28 +349,46 @@
   }
 
   .hero-halo {
-    background: radial-gradient(circle, hsl(var(--accent) / 0.2), transparent 66%);
+    background: radial-gradient(
+      circle,
+      hsl(var(--accent) / 0.2),
+      transparent 66%
+    );
     filter: blur(24px);
     inset: 5% 0 16%;
     position: absolute;
   }
 
   .hero-grid {
-    background-image: linear-gradient(hsl(var(--accent) / 0.09) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--accent) / 0.09) 1px, transparent 1px);
+    background-image:
+      linear-gradient(hsl(var(--accent) / 0.09) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--accent) / 0.09) 1px, transparent 1px);
     background-size: 2.2rem 2.2rem;
     inset: 7% 0 15% 8%;
-    mask-image: linear-gradient(135deg, transparent, black 30%, black 70%, transparent);
+    mask-image: linear-gradient(
+      135deg,
+      transparent,
+      black 30%,
+      black 70%,
+      transparent
+    );
     position: absolute;
     transform: perspective(700px) rotateY(-5deg) rotateX(4deg);
   }
 
   .portrait-frame {
     @apply absolute bottom-12 left-1/2 m-0 h-[23rem] w-[78%] -translate-x-1/2 overflow-hidden rounded-t-[8rem] border border-strong/20 bg-surface sm:h-[29rem];
-    box-shadow: inset 0 1px 0 hsl(var(--border-strong) / 0.1), 0 32px 80px rgba(0, 0, 0, 0.28);
+    box-shadow:
+      inset 0 1px 0 hsl(var(--border-strong) / 0.1),
+      0 32px 80px rgba(0, 0, 0, 0.28);
   }
 
   .portrait-frame::after {
-    background: linear-gradient(to top, hsl(var(--surface)) 4%, transparent 45%);
+    background: linear-gradient(
+      to top,
+      hsl(var(--surface)) 4%,
+      transparent 45%
+    );
     content: "";
     inset: 0;
     pointer-events: none;
@@ -380,7 +402,11 @@
 
   .portrait-fallback {
     @apply flex h-full flex-col items-center justify-center bg-elevated text-center;
-    background-image: radial-gradient(circle at 50% 32%, hsl(var(--accent) / 0.18), transparent 37%);
+    background-image: radial-gradient(
+      circle at 50% 32%,
+      hsl(var(--accent) / 0.18),
+      transparent 37%
+    );
   }
 
   .portrait-fallback span {
@@ -455,6 +481,10 @@
   }
 
   /* About and timeline */
+  .about-section {
+    padding-top: clamp(2.5rem, 4vw, 3rem);
+  }
+
   .about-layout {
     @apply grid gap-10 border-y border-subtle/10 py-12 md:grid-cols-[0.85fr_1.15fr] md:gap-20 md:py-20;
   }
@@ -541,7 +571,9 @@
 
   .project-visual-panel {
     @apply relative min-w-0 rounded-[var(--radius-lg)] border border-strong/10 bg-page p-3 sm:p-5;
-    transition: border-color 250ms ease, transform 350ms ease;
+    transition:
+      border-color 250ms ease,
+      transform 350ms ease;
   }
 
   .project-case:hover .project-visual-panel {
@@ -1035,7 +1067,11 @@
 
   .contact-section {
     @apply border-t border-subtle/10 py-24 md:py-36;
-    background: radial-gradient(circle at 50% 110%, hsl(var(--accent) / 0.15), transparent 50%);
+    background: radial-gradient(
+      circle at 50% 110%,
+      hsl(var(--accent) / 0.15),
+      transparent 50%
+    );
   }
 
   .contact-inner {
