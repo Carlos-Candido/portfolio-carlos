@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import type { PropsWithChildren } from "react";
 
 import { profile } from "@/data/profile";
-import { siteUrl } from "@/lib/site";
+import { absoluteUrl, siteUrl } from "@/lib/site";
 
 import "./globals.css";
 
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: `%s | ${profile.name}`,
   },
   description:
-    "Portfólio de Carlos Cândido, desenvolvedor Full Stack com foco em .NET, aplicações web, APIs, sistemas de gestão e automações.",
+    "Carlos Cândido desenvolve sistemas web, SaaS, APIs REST e integrações com C#, ASP.NET Core, React, Next.js e PostgreSQL.",
   applicationName: `Portfólio de ${profile.name}`,
   authors: [{ name: profile.fullName }],
   creator: profile.fullName,
@@ -22,7 +22,13 @@ export const metadata: Metadata = {
     "Desenvolvedor Full Stack",
     ".NET",
     "ASP.NET Core",
+    "C#",
+    "Node.js",
     "Next.js",
+    "React",
+    "PostgreSQL",
+    "SaaS",
+    "Integrações",
     "APIs REST",
     "Jales",
   ],
@@ -34,13 +40,22 @@ export const metadata: Metadata = {
     siteName: `Portfólio de ${profile.name}`,
     title: `${profile.name} — ${profile.role}`,
     description:
-      "Desenvolvedor Full Stack com foco em .NET, aplicações web, APIs, sistemas de gestão e automações.",
+      "Sistemas web, SaaS, APIs REST e integrações com C#, ASP.NET Core, React, Next.js e PostgreSQL.",
+    images: [
+      {
+        url: absoluteUrl("projects/sigo/sigo-dashboard.webp"),
+        width: 1440,
+        height: 1166,
+        alt: "Dashboard do SIGO, projeto full stack de Carlos Cândido",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `${profile.name} — ${profile.role}`,
     description:
-      "Desenvolvedor Full Stack com foco em .NET, aplicações web, APIs, sistemas de gestão e automações.",
+      "Sistemas web, SaaS, APIs REST e integrações com C#, ASP.NET Core, React, Next.js e PostgreSQL.",
+    images: [absoluteUrl("projects/sigo/sigo-dashboard.webp")],
   },
 };
 

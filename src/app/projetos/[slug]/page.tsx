@@ -10,7 +10,8 @@ type ProjectRouteProps = Readonly<{
   params: { slug: string };
 }>;
 
-export const generateStaticParams = () => projects.map(({ slug }) => ({ slug }));
+export const generateStaticParams = () =>
+  projects.map(({ slug }) => ({ slug }));
 
 export const generateMetadata = ({ params }: ProjectRouteProps): Metadata => {
   const project = getProjectBySlug(params.slug);
@@ -21,6 +22,7 @@ export const generateMetadata = ({ params }: ProjectRouteProps): Metadata => {
 
   const title = `${project.shortName} — Case Study`;
   const canonical = absoluteUrl(`projetos/${project.slug}`);
+  const socialImage = project.screenshots[0];
 
   return {
     title,
@@ -31,11 +33,22 @@ export const generateMetadata = ({ params }: ProjectRouteProps): Metadata => {
       description: project.overview,
       type: "article",
       url: canonical,
+      images: socialImage
+        ? [
+            {
+              url: absoluteUrl(socialImage.src),
+              width: socialImage.width,
+              height: socialImage.height,
+              alt: socialImage.alt,
+            },
+          ]
+        : [],
     },
     twitter: {
       card: "summary_large_image",
       title: `${title} | ${profile.name}`,
       description: project.overview,
+      images: socialImage ? [absoluteUrl(socialImage.src)] : [],
     },
   };
 };
