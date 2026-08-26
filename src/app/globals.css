@@ -101,6 +101,7 @@
   button,
   [role="link"] {
     -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
   }
 
   a:focus-visible,
@@ -118,6 +119,14 @@
 @layer components {
   .section-shell {
     @apply mx-auto w-full max-w-content px-6 md:px-8 xl:px-12;
+  }
+
+  .skip-link {
+    @apply fixed left-4 top-3 z-[60] -translate-y-20 rounded-[var(--radius-sm)] bg-accent-strong px-4 py-3 text-sm font-semibold text-white shadow-lg transition-transform;
+  }
+
+  .skip-link:focus-visible {
+    @apply translate-y-0;
   }
 
   .content-section {

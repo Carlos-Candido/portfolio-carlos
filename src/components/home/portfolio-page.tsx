@@ -312,7 +312,7 @@ export const PortfolioPage = ({
 }: PortfolioPageProps) => (
   <>
     <Header resumeAvailable={resumeAvailable} />
-    <main>
+    <main id="conteudo-principal">
       <Hero photoAvailable={photoAvailable} />
       <ServicesSection />
       <ProjectsSection />

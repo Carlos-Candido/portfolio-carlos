@@ -22,6 +22,9 @@ describe("home components", () => {
   it("renders every required home section and the real projects", () => {
     render(<PortfolioPage photoAvailable resumeAvailable />);
     expect(
+      screen.getByRole("link", { name: /pular para o conteúdo/i }),
+    ).toHaveAttribute("href", "#conteudo-principal");
+    expect(
       screen.getByRole("heading", {
         name: /sistemas apresentados pelo problema que resolvem/i,
       }),

@@ -23,6 +23,9 @@ type CaseStudyPageProps = Readonly<{
 export const CaseStudyPage = ({ project }: CaseStudyPageProps) => (
   <>
     <header className="case-header">
+      <a className="skip-link" href="#conteudo-principal">
+        Pular para o conteúdo
+      </a>
       <div className="section-shell case-nav">
         <Link
           aria-label="Voltar para o portfólio"
@@ -39,7 +42,7 @@ export const CaseStudyPage = ({ project }: CaseStudyPageProps) => (
       </div>
     </header>
 
-    <main>
+    <main id="conteudo-principal">
       <section className="case-hero section-shell" id="inicio">
         <Reveal className="case-hero-copy">
           <Link className="case-back-link" href="/#projetos">

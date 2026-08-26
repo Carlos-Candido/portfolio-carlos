@@ -67,10 +67,7 @@ export const Hero = ({ photoAvailable }: HeroProps) => (
         </ul>
       </div>
 
-      <div
-        aria-label="Apresentação técnica de Carlos Cândido"
-        className={styles.heroVisual}
-      >
+      <div className={styles.heroVisual}>
         <div aria-hidden="true" className={styles.visualGrid} />
         <div className={styles.portraitCard}>
           <div className={styles.portraitImage}>

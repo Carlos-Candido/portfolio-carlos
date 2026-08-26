@@ -13,7 +13,7 @@ export const Footer = () => (
         </a>
         <p>Software útil nasce de problemas bem compreendidos.</p>
       </div>
-      <div className="footer-links" aria-label="Links de contato">
+      <nav aria-label="Links de contato" className="footer-links">
         <ConfiguredLink
           className="text-link"
           href={profile.contact.whatsapp.href}
@@ -35,7 +35,7 @@ export const Footer = () => (
           <Linkedin aria-hidden="true" size={16} />
           {profile.contact.linkedin.label}
         </ConfiguredLink>
-      </div>
+      </nav>
       <a className="back-to-top" href="#inicio">
         Voltar ao topo
         <ArrowUp aria-hidden="true" size={16} />

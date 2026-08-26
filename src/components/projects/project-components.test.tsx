@@ -21,6 +21,9 @@ describe("project components", () => {
     render(<CaseStudyPage project={sigo} />);
 
     expect(
+      screen.getByRole("link", { name: /pular para o conteúdo/i }),
+    ).toHaveAttribute("href", "#conteudo-principal");
+    expect(
       screen.getByRole("heading", { name: "SIGO", level: 1 }),
     ).toBeInTheDocument();
     expect(

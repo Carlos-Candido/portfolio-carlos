@@ -253,7 +253,7 @@
   background: hsl(var(--surface) / 0.96);
   border: 1px solid hsl(var(--border-strong) / 0.2);
   border-radius: var(--radius-md);
-  bottom: 0;
+  bottom: 8.5rem;
   left: 0;
   padding: 1rem;
   position: absolute;

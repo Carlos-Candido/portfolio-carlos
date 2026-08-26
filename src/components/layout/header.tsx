@@ -37,7 +37,10 @@ export const Header = ({ resumeAvailable }: HeaderProps) => {
       (entries) => {
         const visibleEntry = entries
           .filter((entry) => entry.isIntersecting)
-          .sort((first, second) => second.intersectionRatio - first.intersectionRatio)[0];
+          .sort(
+            (first, second) =>
+              second.intersectionRatio - first.intersectionRatio,
+          )[0];
 
         if (visibleEntry?.target.id) {
           setActiveSection(visibleEntry.target.id);
@@ -80,6 +83,9 @@ export const Header = ({ resumeAvailable }: HeaderProps) => {
 
   return (
     <header className="site-header">
+      <a className="skip-link" href="#conteudo-principal">
+        Pular para o conteúdo
+      </a>
       <div className="nav-shell">
         <a aria-label="Ir para o início" className="brand-mark" href="#inicio">
           <span>{profile.initials}</span>
@@ -91,7 +97,9 @@ export const Header = ({ resumeAvailable }: HeaderProps) => {
             const sectionId = item.href.slice(1);
             return (
               <a
-                aria-current={activeSection === sectionId ? "location" : undefined}
+                aria-current={
+                  activeSection === sectionId ? "location" : undefined
+                }
                 className="nav-link"
                 href={item.href}
                 key={item.href}
@@ -109,11 +117,19 @@ export const Header = ({ resumeAvailable }: HeaderProps) => {
             onClick={toggleTheme}
             type="button"
           >
-            {theme === "dark" ? <Sun aria-hidden="true" /> : <Moon aria-hidden="true" />}
+            {theme === "dark" ? (
+              <Sun aria-hidden="true" />
+            ) : (
+              <Moon aria-hidden="true" />
+            )}
           </button>
 
           {resumeAvailable ? (
-            <a className="resume-button desktop-resume" download href={withBasePath(profile.resume.src)}>
+            <a
+              className="resume-button desktop-resume"
+              download
+              href={withBasePath(profile.resume.src)}
+            >
               <Download aria-hidden="true" size={16} />
               {profile.resume.label}
             </a>
@@ -143,6 +159,7 @@ export const Header = ({ resumeAvailable }: HeaderProps) => {
       </div>
 
       <nav
+        aria-hidden={!menuOpen}
         aria-label="Navegação mobile"
         className="mobile-nav"
         data-open={menuOpen}
@@ -152,7 +169,9 @@ export const Header = ({ resumeAvailable }: HeaderProps) => {
           const sectionId = item.href.slice(1);
           return (
             <a
-              aria-current={activeSection === sectionId ? "location" : undefined}
+              aria-current={
+                activeSection === sectionId ? "location" : undefined
+              }
               href={item.href}
               key={item.href}
               onClick={closeMenu}
@@ -165,7 +184,12 @@ export const Header = ({ resumeAvailable }: HeaderProps) => {
           );
         })}
         {resumeAvailable ? (
-          <a download href={withBasePath(profile.resume.src)} onClick={closeMenu} tabIndex={menuOpen ? 0 : -1}>
+          <a
+            download
+            href={withBasePath(profile.resume.src)}
+            onClick={closeMenu}
+            tabIndex={menuOpen ? 0 : -1}
+          >
             <Download aria-hidden="true" size={16} />
             {profile.resume.label}
           </a>
