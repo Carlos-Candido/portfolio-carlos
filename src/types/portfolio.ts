@@ -2,6 +2,7 @@ export const projectVisuals = {
   workshop: "workshop",
   hospital: "hospital",
   civic: "civic",
+  conversation: "conversation",
 } as const;
 
 export type ProjectVisual =
@@ -35,6 +36,14 @@ export type ProjectLink = Readonly<{
   href: string;
 }>;
 
+export type ProjectScreenshot = Readonly<{
+  src: string;
+  alt: string;
+  caption: string;
+  width: number;
+  height: number;
+}>;
+
 export type Project = Readonly<{
   slug: string;
   name: string;
@@ -50,8 +59,10 @@ export type Project = Readonly<{
   modules: readonly string[];
   challenges: readonly string[];
   nextSteps: readonly string[];
+  role: string;
   status: string;
   visual: ProjectVisual;
-  github: ProjectLink;
+  screenshots: readonly ProjectScreenshot[];
+  github: ProjectLink | null;
   demo: ProjectLink | null;
 }>;

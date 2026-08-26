@@ -206,6 +206,47 @@
     @apply mb-8 flex size-11 items-center justify-center rounded-[var(--radius-sm)] border border-strong/20 bg-accent/10 text-accent;
   }
 
+  /* Services */
+  .services-grid {
+    @apply grid gap-px overflow-hidden rounded-[var(--radius-lg)] border border-subtle/10 bg-primary/10 md:grid-cols-3;
+  }
+
+  .service-card {
+    @apply min-h-[22rem] bg-page p-6 md:p-8;
+  }
+
+  .service-card-header {
+    @apply flex items-center justify-between text-accent;
+  }
+
+  .service-card-header svg {
+    @apply size-6;
+  }
+
+  .service-card-header span {
+    @apply font-mono text-[0.62rem] tracking-[0.12em] text-muted;
+  }
+
+  .service-card h3 {
+    @apply mt-16 text-2xl font-semibold tracking-tight text-primary;
+  }
+
+  .service-card > p {
+    @apply mt-4 text-sm leading-6 text-secondary;
+  }
+
+  .service-card ul {
+    @apply mt-7 flex flex-wrap gap-2;
+  }
+
+  .service-card li {
+    @apply rounded-md border border-subtle/10 bg-elevated px-2.5 py-1.5 font-mono text-[0.62rem] text-secondary;
+  }
+
+  .section-cta {
+    @apply mt-6 flex flex-col gap-2 border-t border-subtle/10 pt-6 text-sm text-secondary sm:flex-row sm:items-center sm:justify-between;
+  }
+
   /* Header */
   .site-header,
   .case-header {
@@ -482,11 +523,11 @@
 
   /* About and timeline */
   .about-section {
-    padding-top: clamp(2.5rem, 4vw, 3rem);
+    @apply border-y border-subtle/10 bg-surface/50;
   }
 
   .about-layout {
-    @apply grid gap-10 border-y border-subtle/10 py-12 md:grid-cols-[0.85fr_1.15fr] md:gap-20 md:py-20;
+    @apply grid gap-10 md:grid-cols-[0.85fr_1.15fr] md:gap-20;
   }
 
   .about-heading h2 {
@@ -495,6 +536,10 @@
 
   .about-copy > p {
     @apply mb-5 text-base leading-7 text-secondary md:text-lg md:leading-8;
+  }
+
+  .about-actions {
+    @apply mt-8 flex flex-wrap items-center gap-5;
   }
 
   .facts-grid {
@@ -561,12 +606,44 @@
     @apply lg:order-2;
   }
 
+  .project-reversed .project-screenshot-frame {
+    @apply lg:order-2;
+  }
+
   .project-reversed .project-content {
     @apply lg:order-1;
   }
 
   .project-featured {
     @apply lg:grid-cols-[1.35fr_0.65fr];
+  }
+
+  .project-screenshot-frame {
+    @apply min-w-0 overflow-hidden rounded-[var(--radius-lg)] border border-strong/15 bg-page p-2 sm:p-3;
+    transition:
+      border-color 250ms ease,
+      transform 350ms ease;
+  }
+
+  .project-case:hover .project-screenshot-frame {
+    @apply border-accent/30;
+    transform: translateY(-3px);
+  }
+
+  .project-screenshot-topline {
+    @apply flex items-center justify-between px-1 pb-3 pt-1 font-mono text-[0.58rem] uppercase tracking-[0.12em] text-muted;
+  }
+
+  .project-screenshot-topline span:last-child {
+    @apply text-accent;
+  }
+
+  .project-screenshot {
+    @apply block h-auto w-full rounded-[calc(var(--radius-lg)-0.45rem)] border border-subtle/10 object-cover;
+  }
+
+  .project-screenshot-frame figcaption {
+    @apply px-1 pb-1 pt-3 font-mono text-[0.6rem] text-muted;
   }
 
   .project-visual-panel {
@@ -611,6 +688,26 @@
 
   .project-content > p:not(.project-tagline) {
     @apply mt-4 text-sm leading-6 text-secondary md:text-base md:leading-7;
+  }
+
+  .project-proof {
+    @apply mt-7 divide-y divide-subtle/10 border-y border-subtle/10;
+  }
+
+  .project-proof div {
+    @apply grid gap-2 py-4 sm:grid-cols-[6rem_1fr];
+  }
+
+  .project-proof dt {
+    @apply font-mono text-[0.62rem] uppercase tracking-[0.12em] text-accent;
+  }
+
+  .project-proof dd {
+    @apply text-sm leading-6 text-secondary;
+  }
+
+  .private-repository {
+    @apply inline-flex min-h-11 items-center font-mono text-[0.62rem] uppercase tracking-[0.1em] text-muted;
   }
 
   .project-detail-block {
@@ -1078,6 +1175,14 @@
     @apply text-center;
   }
 
+  .contact-icon {
+    @apply mx-auto mb-6 flex size-11 items-center justify-center rounded-[var(--radius-sm)] border border-accent/25 bg-accent/10 text-accent;
+  }
+
+  .contact-icon svg {
+    @apply size-5;
+  }
+
   .contact-inner h2 {
     @apply mx-auto max-w-[17ch] text-[2.65rem] md:text-6xl;
   }
@@ -1149,6 +1254,11 @@
 
   .case-hero-visual .project-mockup {
     @apply border-strong/20;
+    box-shadow: 0 34px 90px rgba(0, 0, 0, 0.25);
+  }
+
+  .case-main-screenshot {
+    @apply block h-auto w-full rounded-[var(--radius-lg)] border border-strong/20 bg-surface object-cover;
     box-shadow: 0 34px 90px rgba(0, 0, 0, 0.25);
   }
 
@@ -1275,6 +1385,22 @@
 
   .gallery-main {
     @apply lg:col-span-2;
+  }
+
+  .project-gallery-item {
+    @apply min-w-0 overflow-hidden rounded-[var(--radius-lg)] border border-subtle/10 bg-page p-2;
+  }
+
+  .project-gallery-item figure {
+    @apply m-0;
+  }
+
+  .project-gallery-item img {
+    @apply block h-auto w-full rounded-[calc(var(--radius-lg)-0.4rem)];
+  }
+
+  .project-gallery-item figcaption {
+    @apply px-2 pb-2 pt-3 font-mono text-[0.62rem] text-muted;
   }
 
   .gallery-architecture,

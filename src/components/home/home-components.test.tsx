@@ -9,31 +9,38 @@ describe("home components", () => {
     render(<Hero photoAvailable={false} />);
     expect(
       screen.getByRole("heading", {
-        name: /transformo problemas reais/i,
+        name: /desenvolvo sistemas web que organizam operações/i,
         level: 1,
       }),
     ).toBeInTheDocument();
     expect(
       screen.getByLabelText(/espaço reservado para o retrato/i),
     ).toBeInTheDocument();
-    expect(screen.getByText(/developer.ts/i)).toBeInTheDocument();
+    expect(screen.getByText(/da interface aos dados/i)).toBeInTheDocument();
   });
 
   it("renders every required home section and the real projects", () => {
     render(<PortfolioPage photoAvailable resumeAvailable />);
     expect(
       screen.getByRole("heading", {
-        name: /projetos que começam no problema/i,
+        name: /sistemas apresentados pelo problema que resolvem/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        name: /soluções completas para operações/i,
       }),
     ).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "SIGO" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Hospix" })).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: "Civitas" }),
     ).toBeInTheDocument();
     expect(
+      screen.getByRole("heading", { name: "FlowZap" }),
+    ).toBeInTheDocument();
+    expect(
       screen.getByRole("heading", {
-        name: /vamos transformar uma ideia em software/i,
+        name: /vamos organizar sua próxima operação em software/i,
       }),
     ).toBeInTheDocument();
     expect(

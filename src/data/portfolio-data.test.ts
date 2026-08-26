@@ -9,9 +9,13 @@ describe("portfolio data", () => {
     expect(profile.fullName).toBe("Carlos Alberto Ferreira Cândido");
     expect(projects.map(({ slug }) => slug)).toEqual([
       "sigo",
-      "hospix",
       "civitas",
+      "flowzap",
     ]);
+    expect(projects.every(({ screenshots }) => screenshots.length === 3)).toBe(
+      true,
+    );
+    expect(getProjectBySlug("flowzap")?.github).toBeNull();
   });
 
   it("finds a project by slug and rejects unknown slugs", () => {

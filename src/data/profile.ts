@@ -11,14 +11,15 @@ export const profile = {
   initials: "CC",
   role: "Desenvolvedor Full Stack",
   location: "Jales, São Paulo — Brasil",
-  availability: "Aberto a oportunidades e novos projetos",
-  headline: "Transformo problemas reais em software funcional.",
+  availability: "Disponível para projetos e oportunidades",
+  headline:
+    "Desenvolvo sistemas web que organizam operações e tiram processos do improviso.",
   heroDescription:
-    "Desenvolvo aplicações web, APIs REST, sistemas de gestão e automações com foco em arquitetura backend e experiências claras para quem usa.",
+    "Construo aplicações full stack, APIs e integrações com foco em .NET, React e bancos relacionais — do entendimento do fluxo à entrega.",
   focusAreas: ["APIs", "Web", "Automation"],
   about: [
-    "Sou desenvolvedor de software em início de carreira, formado como Técnico em Desenvolvimento de Sistemas e atualmente cursando Análise e Desenvolvimento de Sistemas na FATEC Jales.",
-    "Gosto de entender o problema antes da tecnologia. Meu trabalho combina backend, interfaces web e banco de dados para transformar processos manuais em sistemas úteis, organizados e preparados para evoluir.",
+    "Sou Técnico em Desenvolvimento de Sistemas pela ETEC e curso Análise e Desenvolvimento de Sistemas na FATEC Jales.",
+    "Atuo de ponta a ponta em projetos práticos: entendo o fluxo, estruturo regras de negócio, construo APIs, interfaces e persistência e preparo a aplicação para ser entregue.",
   ],
   photo: {
     src: "/profile/carlos-candido.jpg",
@@ -45,6 +46,34 @@ export const profile = {
     { label: "Frontend", value: "Next.js & React" },
     { label: "Foco", value: "Sistemas de gestão" },
   ],
+  services: [
+    {
+      title: "Sistemas web e SaaS",
+      description:
+        "Aplicações para organizar cadastros, operações, permissões, dashboards e rotinas internas em uma única plataforma.",
+      deliverables: [
+        "Sistemas de gestão",
+        "Dashboards administrativos",
+        "Produtos SaaS",
+      ],
+    },
+    {
+      title: "APIs e integrações",
+      description:
+        "APIs REST e conexões entre frontend, banco de dados e serviços externos, com contratos e autenticação bem definidos.",
+      deliverables: [
+        "ASP.NET Core",
+        "Autenticação JWT",
+        "Integrações externas",
+      ],
+    },
+    {
+      title: "Automação e evolução",
+      description:
+        "Automação de tarefas, modernização e manutenção de aplicações que precisam reduzir etapas manuais e continuar evoluindo.",
+      deliverables: ["Automações", "Modernização", "Manutenção evolutiva"],
+    },
+  ],
   trajectory: [
     {
       title: "Técnico em Desenvolvimento de Sistemas",
@@ -55,7 +84,7 @@ export const profile = {
     {
       title: "Desenvolvimento de projetos acadêmicos",
       description:
-        "Construção de sistemas completos para oficinas, gestão hospitalar e administração pública.",
+        "Construção de sistemas completos para oficinas, gestão pública e atendimento conversacional.",
       status: "Projetos aplicados",
     },
     {
@@ -91,6 +120,7 @@ export const profile = {
         "C#",
         ".NET",
         "ASP.NET Core",
+        "Node.js",
         "Entity Framework Core",
         "REST APIs",
         "JWT",
@@ -140,10 +170,10 @@ export const profile = {
 
 export const navigation = [
   { label: "Início", href: "#inicio" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Trajetória", href: "#trajetoria" },
+  { label: "Serviços", href: "#servicos" },
   { label: "Projetos", href: "#projetos" },
   { label: "Tecnologias", href: "#tecnologias" },
+  { label: "Sobre", href: "#sobre" },
   { label: "Contato", href: "#contato" },
 ] as const;
 
