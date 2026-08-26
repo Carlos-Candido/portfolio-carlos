@@ -20,6 +20,9 @@ describe("portfolio data", () => {
 
   it("finds a project by slug and rejects unknown slugs", () => {
     expect(getProjectBySlug("sigo")?.shortName).toBe("SIGO");
+    expect(getProjectBySlug("sigo")?.demo?.href).toBe(
+      "https://github.com/Carlos-Candido/teste-sigo-front",
+    );
     expect(getProjectBySlug("inexistente")).toBeUndefined();
   });
 

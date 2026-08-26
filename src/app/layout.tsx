@@ -45,7 +45,7 @@ export const metadata: Metadata = {
       {
         url: absoluteUrl("projects/sigo/sigo-dashboard.webp"),
         width: 1440,
-        height: 1166,
+        height: 1000,
         alt: "Dashboard do SIGO, projeto full stack de Carlos Cândido",
       },
     ],

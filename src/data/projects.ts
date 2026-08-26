@@ -53,10 +53,10 @@ export const projects = [
     screenshots: [
       {
         src: "/projects/sigo/sigo-dashboard.webp",
-        alt: "Dashboard do SIGO com indicadores, clientes e veículos em atendimento",
+        alt: "Dashboard do SIGO com indicadores de clientes, funcionários, serviços, peças, pedidos e veículos",
         caption: "Visão geral da operação da oficina",
         width: 1440,
-        height: 1166,
+        height: 1000,
       },
       {
         src: "/projects/sigo/sigo-veiculos.webp",
@@ -66,10 +66,10 @@ export const projects = [
         height: 1000,
       },
       {
-        src: "/projects/sigo/sigo-clientes.webp",
-        alt: "Tela de clientes cadastrados no SIGO",
-        caption: "Cadastro e consulta de clientes",
-        width: 1440,
+        src: "/projects/sigo/sigo-area-cliente.webp",
+        alt: "Área do cliente do SIGO com veículos e histórico de serviços",
+        caption: "Veículos e histórico na área do cliente",
+        width: 900,
         height: 1000,
       },
     ],
@@ -79,7 +79,7 @@ export const projects = [
     },
     demo: {
       label: "Ver frontend no GitHub",
-      href: "https://github.com/PI-SIGO/SIGO-FrontEnd",
+      href: "https://github.com/Carlos-Candido/teste-sigo-front",
     },
   },
   {
